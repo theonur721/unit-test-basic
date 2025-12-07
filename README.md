@@ -42,4 +42,3 @@
 - Sayacın başlangıç değerinin **0** olduğu test edildi.
 - "Arttır" butonuna her tıklamada sayacın artıp artmadığı doğrulandı.
 - "Azalt" butonuna tıklandığında sayacın değerinin azaldığı kontrol edildi.
-# unit-test-basic
